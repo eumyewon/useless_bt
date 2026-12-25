@@ -35,24 +35,17 @@
       ]
     },
     {
-      "id": "content-2",
+      "id": "test1234",
       "name": "test",
       "description": "",
       "open": false,
       "minecraft": "1.21.11",
       "loader": {
         "type": "fabric",
-        "version": "0.21.1"
+        "version": "latest"
       },
       "server": "uva.kro.kr",
-      "mods": [
-        {
-          "file": "voicechat-fabric-1.21.11-2.6.22.jar",
-          "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/CN53keBo/voicechat-fabric-1.21.11-2.6.22.jar",
-          "sha1": "d607bc579bb5e0488a539ed87e62e91f10d38376",
-          "size": 5591115
-        }
-      ]
+      "mods": []
     }
   ]
 }
