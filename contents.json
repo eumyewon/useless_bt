@@ -33,19 +33,6 @@
           "size": 290011
         }
       ]
-    },
-    {
-      "id": "test1234",
-      "name": "test",
-      "description": "",
-      "open": true,
-      "minecraft": "1.21.11",
-      "loader": {
-        "type": "fabric",
-        "version": "latest"
-      },
-      "server": "uva.kro.kr",
-      "mods": []
     }
   ]
 }
