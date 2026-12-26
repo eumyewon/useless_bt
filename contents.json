@@ -38,7 +38,7 @@
       "id": "test1234",
       "name": "test",
       "description": "",
-      "open": false,
+      "open": true,
       "minecraft": "1.21.11",
       "loader": {
         "type": "fabric",
