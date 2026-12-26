@@ -33,6 +33,19 @@
           "size": 290011
         }
       ]
+    },
+    {
+      "id": "expo",
+      "name": "황혼 박람회",
+      "description": "",
+      "open": true,
+      "minecraft": "1.21.11",
+      "loader": {
+        "type": "fabric",
+        "version": "latest"
+      },
+      "server": "uva.kro.kr",
+      "mods": []
     }
   ]
 }
